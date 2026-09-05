@@ -23,7 +23,7 @@ Flights get cancelled. Connections get missed. TripGuard AI detects the disrupti
 
 ---
 
-## 📑 Quick Navigation
+## 📑 Quick Navigations
 
 1. [The Problem](#-the-problem)
 2. [Our Solution](#-our-solution)
