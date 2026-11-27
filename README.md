@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧳✈️ TripGuard Ai
+# 🧳✈️ TripGuard AI
 
 **Autonomous Travel-Disruption Concierge**
 
