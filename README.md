@@ -2,7 +2,7 @@
 
 # 🧳✈️ TripGuard AI
 
-**Autonomous Travel-Disruption Concierge**
+**Autonomous Travel-Disruption Concierges**
 
 *Recent American Express CodeStreet Hackathon 2026 *
 
