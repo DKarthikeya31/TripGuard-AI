@@ -53,7 +53,7 @@ Existing travel apps only **display** disruption information. None of them **act
 
 ---
 
-## 💡 Our Solution
+## 💡 Our Proposed Solution
 
 **TripGuard AI** is an autonomous agent that watches a card member's itinerary in real time and, when a disruption occurs, independently:
 
