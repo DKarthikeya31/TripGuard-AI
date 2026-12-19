@@ -2,9 +2,9 @@
 
 # 🧳✈️ TripGuard AI
 
-Autonomous Travel-Disruption Concierges
+**Autonomous Travel-Disruption Concierges**
 
-Recent American Express CodeStreet Hackathon 2026
+*Recent American Express CodeStreet Hackathon 2026*
 
 ![React Native](https://img.shields.io/badge/Frontend-React%20Native-61DAFB?style=flat-square&logo=react)
 ![Kafka](https://img.shields.io/badge/Kafka%20-61DAFB?style=flat-square&logo=Kafka)
