@@ -40,7 +40,7 @@ Flights get cancelled. Connections get missed. TripGuard AI detects the disrupti
 
 ---
 
-## 🚩 The Problem
+## 🚩 The Problem:
 
 Travel disruptions are one of the most stressful moments in a card member's journey — and today, resolving them is almost entirely manual.
 
